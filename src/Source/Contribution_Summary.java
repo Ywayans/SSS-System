@@ -31,7 +31,6 @@ public class Contribution_Summary extends JFrame {
     private int currentYear = 2025;
     private XChartPanel<CategoryChart> chartPanel;
     private JLabel yearLabel;
-    s
     private Map<Integer, YearData> allYearsData = new HashMap<>();
     
     static class YearData {
